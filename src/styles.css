@@ -1,1 +1,49 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles*/
+@import url('https://fonts.googleapis.com/css2?family=Monda:wght@400..700&display=swap');
+
+/*Variables for color assignment*/
+:root{
+    --color-text: #1c1c1b;
+    --color-text-secondary: #f6f5ec;
+    --color-background: #f6f5ec;
+    --color-secondary-background: #232323;
+    --color-primary: #f6f5ec;
+    --icons-header: #fbf7f4;
+    --links-hover: #685d64;
+    --span-color: #979086;
+    --primary-btn: #809671;
+    --primary-btn-hover: #b3b792;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    font-family: 'Monda', sans-serif;
+}
+
+.primary-btn{
+    font-weight: bold;
+    background-color: var(--primary-btn);
+    color: var(--color-text);
+    padding: 1rem 2rem;
+    border-radius: 10px ;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;  
+}
+
+.primary-btn:hover{
+    background-color: var(--primary-btn-hover);
+}
+
+.primary-btn:active{
+    transform: scale(0.95);
+}
